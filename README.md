@@ -398,6 +398,8 @@ The [DPYC Oracle](https://dpyc-oracle.fastmcp.app/mcp) lists the live network wi
 
 DPYC&trade;, Tollbooth DPYC&trade;, and Don't Pester Your Customer&trade; are trademarks of Lonnie VanZandt. See the [TRADEMARKS.md](https://github.com/lonniev/dpyc-community/blob/main/TRADEMARKS.md) in the dpyc-community repository for usage guidelines.
 
+Schwab is a trademark of Charles Schwab &amp; Co., Inc. schwab-mcp is an independent connector. It uses no Schwab logo.
+
 ## License
 
 Apache License 2.0 -- see [LICENSE](LICENSE) and [NOTICE](NOTICE) for details.
