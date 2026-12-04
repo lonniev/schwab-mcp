@@ -1,6 +1,6 @@
 # schwab-mcp
 
-![Open Positions — Options Risk Profile](assets/hero-banner.png)
+![A broker's morning desk at dawn — Schwab MCP](assets/og-image.png)
 
 **Your brokerage data, conversationally.** Ask your AI assistant about your positions, screen option spreads, audit today's trades against your strategy rules, and get end-of-day reports — all from natural language. The data cost? About 6 sats per session (~$0.005).
 
@@ -398,7 +398,7 @@ The [DPYC Oracle](https://dpyc-oracle.fastmcp.app/mcp) lists the live network wi
 
 DPYC&trade;, Tollbooth DPYC&trade;, and Don't Pester Your Customer&trade; are trademarks of Lonnie VanZandt. See the [TRADEMARKS.md](https://github.com/lonniev/dpyc-community/blob/main/TRADEMARKS.md) in the dpyc-community repository for usage guidelines.
 
-Schwab is a trademark of Charles Schwab &amp; Co., Inc. schwab-mcp is an independent connector. It uses no Schwab logo.
+Schwab is a trademark of Charles Schwab &amp; Co., Inc. schwab-mcp is an independent connector, not affiliated with or endorsed by Charles Schwab &amp; Co., Inc. It uses no Schwab logo.
 
 ## License
 
