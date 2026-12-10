@@ -349,6 +349,10 @@ class TestToolRegistry:
         assert "begin_oauth" in caps
         assert "check_oauth_status" in caps
         assert "check_proof_status" in caps
+        # tollbooth-dpyc 0.139.0 removed OpenTimestamps ledger notarization.
+        assert "notarize_ledger" not in caps
+        assert "get_notarization_proof" not in caps
+        assert "list_notarizations" not in caps
 
     def test_paid_tools_have_paid_category(self):
         from server import TOOL_REGISTRY
