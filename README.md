@@ -127,8 +127,6 @@ All paid tools take the patron's `npub`; the connection proves it.
 | `receive_npub_proof` | Collect the reply into this connection, which then holds the npub |
 | `get_operator_onboarding_status` | Report operator configuration readiness |
 | `get_patron_onboarding_status` | Report patron credential readiness |
-| `list_notarizations` | List recent Bitcoin notarization records |
-| `get_notarization_proof` | Generate a Merkle inclusion proof for a patron balance |
 
 All brokerage tools are read-only. No orders are placed.
 
