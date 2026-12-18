@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.lonniev/schwab-mcp",
+  "name": "com.tollbooth-dpyc/schwab-mcp",
   "title": "Schwab",
   "description": "Charles Schwab brokerage data for AI agents, multi-tenant — a Tollbooth DPYC™ Operator",
   "websiteUrl": "https://cafe.tollbooth-dpyc.com/products/schwab-mcp",

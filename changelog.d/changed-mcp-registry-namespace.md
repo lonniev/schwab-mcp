@@ -1,0 +1,1 @@
+- The Official MCP Registry name is `com.tollbooth-dpyc/schwab-mcp`.
