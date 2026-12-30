@@ -1512,7 +1512,7 @@ requires-dist = [
     { name = "pytest-asyncio", marker = "extra == 'dev'", specifier = ">=0.21" },
     { name = "python-dotenv", specifier = ">=1.0.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.16.0" },
-    { name = "tollbooth-dpyc", extras = ["nostr", "telemetry"], specifier = "==0.150.0" },
+    { name = "tollbooth-dpyc", extras = ["nostr", "telemetry"], specifier = "==0.154.0" },
 ]
 provides-extras = ["dev"]
 
@@ -1559,7 +1559,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/bb/89/6df40b0c5fd9a1c30
 
 [[package]]
 name = "tollbooth-dpyc"
-version = "0.150.0"
+version = "0.154.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "coincurve" },
@@ -1567,9 +1567,9 @@ dependencies = [
     { name = "httpx" },
     { name = "pynostr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/48/68/4081599f50147bf9ba194af15c0cad0fe79cf0fa9003f1042a1478888a8a/tollbooth_dpyc-0.150.0.tar.gz", hash = "sha256:544d5650b4547dc11a6f6ddc21f7704506bd792a7e262f1710727018913373b1", size = 3205103, upload-time = "2026-12-29T04:48:16.025Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fd/41/d3f8a745caf1f53b52961884443d4d2a1ef0146603e92ed13930aaee7046/tollbooth_dpyc-0.154.0.tar.gz", hash = "sha256:bf00e3e08f76bdb0f306c681542677ea12f6136e58e7536b05b0252f2e190fe3", size = 3232764, upload-time = "2026-12-30T04:47:14.091Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/01/99/cdc8eb33ada0e87f5e66be0f14400c3b2cd9d07d73ea486427e9620cb1f3/tollbooth_dpyc-0.150.0-py3-none-any.whl", hash = "sha256:67fd1a72ecece83cea62c311261a0a94bdf7c031d23fd82f3603db39eaacbfb4", size = 622506, upload-time = "2026-12-29T04:48:13.799Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/ed/c54df1e27e71f1560d4482be8261ef6385173bbdb09a89747111afd5f27f/tollbooth_dpyc-0.154.0-py3-none-any.whl", hash = "sha256:a34ec725934ae4fd2453f8f86f972ed87965331b9e0b77bd0d289490e62ced5e", size = 642625, upload-time = "2026-12-30T04:47:12.194Z" },
 ]
 
 [package.optional-dependencies]
